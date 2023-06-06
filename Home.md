@@ -21,8 +21,18 @@ HTML/CSS :
 
 ![Screenshot (2178)](https://github.com/AGamra/My_clinic/assets/95383719/f8370f7a-64c0-46ad-a3b4-5fb1b7b4ab1e)
 
-*Test mongodb
-![Screenshot (2179)](https://github.com/AGamra/My_clinic/assets/95383719/499f3a24-a558-4baf-ad5e-bf41c543fe7a)
-Mongo shell 
 
-![Screenshot (2181)](https://github.com/AGamra/My_clinic/assets/95383719/1deeaa51-8a76-465d-9b3a-29e92a2eb0c8)
+#MongoDB
+We have uploaded the mongoose library to use in the database 
+We use mongoAtlas database
+![Screenshot (2183)](https://github.com/AGamra/My_clinic/assets/95383719/0dd6d5c6-78ef-4770-8bde-751520ac96e8)
+
+We have 3 collections  
+
+Signup :name , email and password 
+
+Login : email and password 
+
+Booking : bookingname , servicetype, date and time 
+
+*The database is not linked
